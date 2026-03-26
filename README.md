@@ -34,7 +34,7 @@ Data Processing Steps:
 
  Installation:
 
-git clone https://github.com/your-username/sale-forecast.git
+git clone https://github.com/Udaya-Reddy-397/sale-forecast.git
 cd sale-forecast
 pip install -r requirements.txt
 
